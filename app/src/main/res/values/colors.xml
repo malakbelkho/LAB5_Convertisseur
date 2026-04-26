@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="deep_navy">#1F2544</color>
+    <color name="violet">#7C4DFF</color>
+    <color name="pink">#FF4F9A</color>
+    <color name="cyan">#28D7FF</color>
+    <color name="soft_bg">#F7F3FF</color>
+    <color name="card_white">#FFFFFFFF</color>
+    <color name="text_dark">#25263A</color>
+    <color name="text_soft">#6F7185</color>
 </resources>
